@@ -1,0 +1,8 @@
+{
+  "description": "A personal wine cellar manager and tasting journal. It tracks bottles, pending deliveries, storage slots and drink windows, and records tasting notes.",
+  "entry": "client/dist/index.html",
+  "name": "Wine Cellar & Tasting Journal",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "wine-cellar-tasting-journal"
+}

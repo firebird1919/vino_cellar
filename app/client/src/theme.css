@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --font-serif: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+}
+
+/* Dark cellar look (inspired by the reference app): near-black, warm gold,
+   italic serif display. Dark in both system modes by design. */
+:root {
+  color-scheme: dark;
+  --bg: #0d0c0b;
+  --surface: #1c1a17;
+  --surface2: #2a251e;
+  --text: #f5efe3;
+  --dim: #b3a48f;
+  --border: #3a332a;
+  --accent: #d2a24c;
+  --on-accent: #1a1206;
+  --brass: #d2a24c;
+  --sage: #57b08a;
+  --danger: #e07a63;
+  --wine: #8a4353;
+  --slot-empty: #26221c;
+  --radius: 16px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+  input, select, textarea {
+    font-size: 16px; /* prevents iOS zoom on focus */
+  }
+}
